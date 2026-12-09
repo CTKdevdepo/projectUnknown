@@ -1,0 +1,2 @@
+# Tüm metin dosyalarında satır sonlarını LF olarak tut
+* text=auto eol=lf

@@ -1,0 +1,20 @@
+# Godot 4 önbelleği ve içe aktarma dosyaları (her bilgisayarda yeniden oluşur)
+.godot/
+
+# Android derleme şablonu
+/android/
+
+# Dışa aktarılan oyun dosyaları (itch.io / Steam yüklemeleri)
+builds/
+*.exe
+*.pck
+*.zip
+
+# İşletim sistemi çöpleri
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editör ayarları
+.vscode/
+*.tmp
